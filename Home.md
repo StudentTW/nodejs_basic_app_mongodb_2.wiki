@@ -5,9 +5,6 @@ You should complete the  first app  before doing this to understand better https
 2.	Let’s add dependencies to use Mongodb
 a.	We need Mongo dB & Mongoose Libraries.
 3.	Add this 2 lines after “express”:”latest”
-
-
-
 4.	Save the package.json after changes
 
 5.	Open app.js
@@ -22,11 +19,13 @@ a.	We need Mongo dB & Mongoose Libraries.
 
 10.	Save the file after doing changes.
 
-11.	Now the download the libraries using “npm install” 
+11.	Now the download the libraries using 
+          “npm install” 
 
-12.	Now execute the app using “npm start”
+12.	Now execute the app using 
+          “npm start”
 
 13.	You will see
 
 		Example app listening at http://0.0.0.0:8080
-Database connection successful.
+                Database connection successful.
